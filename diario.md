@@ -1,3 +1,4 @@
 # Diario
 
 - 2025-10-20: Deixar pendente a ficha sem nome.
+- 2025-10-24: Recusar um documento que nao comeca por BI-.
