@@ -3,3 +3,4 @@
 - 2025-10-20: Deixar pendente a ficha sem nome.
 - 2025-10-24: Recusar um documento que nao comeca por BI-.
 - 2025-10-28: Usar numeros de documento ficticios.
+- 2025-10-31: Resumir o estado de cada cliente de exemplo.
