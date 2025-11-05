@@ -4,3 +4,4 @@
 - 2025-10-24: Recusar um documento que nao comeca por BI-.
 - 2025-10-28: Usar numeros de documento ficticios.
 - 2025-10-31: Resumir o estado de cada cliente de exemplo.
+- 2025-11-05: Rever a data de validade.
