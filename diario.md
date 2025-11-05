@@ -5,3 +5,4 @@
 - 2025-10-28: Usar numeros de documento ficticios.
 - 2025-10-31: Resumir o estado de cada cliente de exemplo.
 - 2025-11-05: Rever a data de validade.
+- 2025-11-05: Revisao do mesmo dia.
