@@ -7,3 +7,4 @@
 - 2025-11-05: Rever a data de validade.
 - 2025-11-05: Revisao do mesmo dia.
 - 2025-11-07: Listar os campos obrigatorios da ficha (07/11/2025).
+- 2025-11-14: Aprovar a ficha completa e valida (14/11/2025).
