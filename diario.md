@@ -10,3 +10,4 @@
 - 2025-11-14: Aprovar a ficha completa e valida (14/11/2025).
 - 2025-11-18: Rejeitar o documento fora de validade (18/11/2025).
 - 2025-11-23: Deixar pendente a ficha sem nome (23/11/2025).
+- 2025-11-27: Recusar um documento que nao comeca por BI- (27/11/2025).
