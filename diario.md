@@ -11,3 +11,4 @@
 - 2025-11-18: Rejeitar o documento fora de validade (18/11/2025).
 - 2025-11-23: Deixar pendente a ficha sem nome (23/11/2025).
 - 2025-11-27: Recusar um documento que nao comeca por BI- (27/11/2025).
+- 2025-11-30: Usar numeros de documento ficticios (30/11/2025).
