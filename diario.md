@@ -15,3 +15,4 @@
 - 2025-12-02: Resumir o estado de cada cliente de exemplo (02/12/2025).
 - 2025-12-05: Rever a data de validade (05/12/2025).
 - 2025-12-05: Revisao do mesmo dia.
+- 2025-12-13: Listar os campos obrigatorios da ficha (13/12/2025).
