@@ -28,3 +28,4 @@
 - 2026-01-17: Aprovar a ficha completa e valida (17/01/2026).
 - 2026-01-20: Rejeitar o documento fora de validade (20/01/2026).
 - 2026-01-22: Deixar pendente a ficha sem nome (22/01/2026).
+- 2026-01-27: Recusar um documento que nao comeca por BI- (27/01/2026).
