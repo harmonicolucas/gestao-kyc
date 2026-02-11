@@ -34,3 +34,4 @@
 - 2026-02-05: Rever a data de validade (05/02/2026).
 - 2026-02-05: Revisao do mesmo dia.
 - 2026-02-08: Listar os campos obrigatorios da ficha (08/02/2026).
+- 2026-02-11: Aprovar a ficha completa e valida (11/02/2026).
