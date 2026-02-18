@@ -36,3 +36,4 @@
 - 2026-02-08: Listar os campos obrigatorios da ficha (08/02/2026).
 - 2026-02-11: Aprovar a ficha completa e valida (11/02/2026).
 - 2026-02-16: Rejeitar o documento fora de validade (16/02/2026).
+- 2026-02-18: Deixar pendente a ficha sem nome (18/02/2026).
