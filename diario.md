@@ -41,3 +41,4 @@
 - 2026-02-23: Usar numeros de documento ficticios (23/02/2026).
 - 2026-02-27: Resumir o estado de cada cliente de exemplo (27/02/2026).
 - 2026-03-04: Rever a data de validade (04/03/2026).
+- 2026-03-04: Revisao do mesmo dia.
