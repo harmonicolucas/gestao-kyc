@@ -48,3 +48,4 @@
 - 2026-03-20: Deixar pendente a ficha sem nome (20/03/2026).
 - 2026-03-23: Recusar um documento que nao comeca por BI- (23/03/2026).
 - 2026-03-26: Usar numeros de documento ficticios (26/03/2026).
+- 2026-03-29: Resumir o estado de cada cliente de exemplo (29/03/2026).
