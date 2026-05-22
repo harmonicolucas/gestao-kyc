@@ -72,3 +72,4 @@
 - 2026-05-14: Listar os campos obrigatorios da ficha (14/05/2026).
 - 2026-05-15: Aprovar a ficha completa e valida (15/05/2026).
 - 2026-05-19: Rejeitar o documento fora de validade (19/05/2026).
+- 2026-05-22: Deixar pendente a ficha sem nome (22/05/2026).
