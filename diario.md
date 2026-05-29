@@ -75,3 +75,4 @@
 - 2026-05-22: Deixar pendente a ficha sem nome (22/05/2026).
 - 2026-05-27: Recusar um documento que nao comeca por BI- (27/05/2026).
 - 2026-05-28: Usar numeros de documento ficticios (28/05/2026).
+- 2026-05-29: Resumir o estado de cada cliente de exemplo (29/05/2026).
