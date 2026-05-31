@@ -77,3 +77,4 @@
 - 2026-05-28: Usar numeros de documento ficticios (28/05/2026).
 - 2026-05-29: Resumir o estado de cada cliente de exemplo (29/05/2026).
 - 2026-05-31: Rever a data de validade (31/05/2026).
+- 2026-05-31: Revisao do mesmo dia.
