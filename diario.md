@@ -87,3 +87,4 @@
 - 2026-06-12: Resumir o estado de cada cliente de exemplo (12/06/2026).
 - 2026-06-15: Rever a data de validade (15/06/2026).
 - 2026-06-15: Revisao do mesmo dia.
+- 2026-06-17: Listar os campos obrigatorios da ficha (17/06/2026).
