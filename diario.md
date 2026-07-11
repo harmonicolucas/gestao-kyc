@@ -97,3 +97,4 @@
 - 2026-07-06: Rever a data de validade (06/07/2026).
 - 2026-07-06: Revisao do mesmo dia.
 - 2026-07-09: Listar os campos obrigatorios da ficha (09/07/2026).
+- 2026-07-11: Aprovar a ficha completa e valida (11/07/2026).
