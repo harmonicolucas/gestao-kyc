@@ -120,3 +120,4 @@
 - 2026-08-15: Deixar pendente a ficha sem nome (15/08/2026).
 - 2026-08-18: Recusar um documento que nao comeca por BI- (18/08/2026).
 - 2026-08-19: Usar numeros de documento ficticios (19/08/2026).
+- 2026-08-23: Resumir o estado de cada cliente de exemplo (23/08/2026).
