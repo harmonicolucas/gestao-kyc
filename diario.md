@@ -122,3 +122,4 @@
 - 2026-08-19: Usar numeros de documento ficticios (19/08/2026).
 - 2026-08-23: Resumir o estado de cada cliente de exemplo (23/08/2026).
 - 2026-08-24: Rever a data de validade (24/08/2026).
+- 2026-08-24: Revisao do mesmo dia.
