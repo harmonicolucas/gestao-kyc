@@ -124,3 +124,4 @@
 - 2026-08-24: Rever a data de validade (24/08/2026).
 - 2026-08-24: Revisao do mesmo dia.
 - 2026-08-26: Listar os campos obrigatorios da ficha (26/08/2026).
+- 2026-08-28: Aprovar a ficha completa e valida (28/08/2026).
