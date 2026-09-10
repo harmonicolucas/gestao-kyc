@@ -128,3 +128,4 @@
 - 2026-08-29: Rejeitar o documento fora de validade (29/08/2026).
 - 2026-09-02: Deixar pendente a ficha sem nome (02/09/2026).
 - 2026-09-08: Recusar um documento que nao comeca por BI- (08/09/2026).
+- 2026-09-10: Usar numeros de documento ficticios (10/09/2026).
