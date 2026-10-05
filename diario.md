@@ -145,3 +145,4 @@
 - 2026-10-01: Aprovar a ficha completa e valida (01/10/2026).
 - 2026-10-03: Rejeitar o documento fora de validade (03/10/2026).
 - 2026-10-04: Deixar pendente a ficha sem nome (04/10/2026).
+- 2026-10-05: Recusar um documento que nao comeca por BI- (05/10/2026).
