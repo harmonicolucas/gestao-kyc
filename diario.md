@@ -153,3 +153,4 @@
 - 2026-10-11: Listar os campos obrigatorios da ficha (11/10/2026).
 - 2026-10-12: Aprovar a ficha completa e valida (12/10/2026).
 - 2026-10-13: Rejeitar o documento fora de validade (13/10/2026).
+- 2026-10-14: Deixar pendente a ficha sem nome (14/10/2026).
