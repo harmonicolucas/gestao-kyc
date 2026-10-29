@@ -161,3 +161,4 @@
 - 2026-10-23: Revisao do mesmo dia.
 - 2026-10-27: Listar os campos obrigatorios da ficha (27/10/2026).
 - 2026-10-28: Aprovar a ficha completa e valida (28/10/2026).
+- 2026-10-29: Rejeitar o documento fora de validade (29/10/2026).
