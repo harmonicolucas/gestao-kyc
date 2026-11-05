@@ -167,3 +167,4 @@
 - 2026-11-02: Usar numeros de documento ficticios (02/11/2026).
 - 2026-11-04: Resumir o estado de cada cliente de exemplo (04/11/2026).
 - 2026-11-05: Rever a data de validade (05/11/2026).
+- 2026-11-05: Revisao do mesmo dia.
