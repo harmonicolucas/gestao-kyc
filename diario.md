@@ -173,3 +173,4 @@
 - 2026-11-09: Rejeitar o documento fora de validade (09/11/2026).
 - 2026-11-10: Deixar pendente a ficha sem nome (10/11/2026).
 - 2026-11-13: Recusar um documento que nao comeca por BI- (13/11/2026).
+- 2026-11-15: Usar numeros de documento ficticios (15/11/2026).
