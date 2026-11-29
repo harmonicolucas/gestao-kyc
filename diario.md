@@ -184,3 +184,4 @@
 - 2026-11-24: Recusar um documento que nao comeca por BI- (24/11/2026).
 - 2026-11-26: Usar numeros de documento ficticios (26/11/2026).
 - 2026-11-27: Resumir o estado de cada cliente de exemplo (27/11/2026).
+- 2026-11-29: Rever a data de validade (29/11/2026).
