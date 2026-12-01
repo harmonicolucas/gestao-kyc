@@ -1,6 +1,12 @@
+import json
 import unittest
+from pathlib import Path
 
-from kyc import AMOSTRAS, avaliar
+from kyc import avaliar
+
+AMOSTRAS = json.loads(
+    (Path(__file__).resolve().parents[1] / "dados" / "amostras.json").read_text(encoding="utf-8")
+)
 
 
 class KycTeste(unittest.TestCase):

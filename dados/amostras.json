@@ -1,0 +1,30 @@
+[
+  {
+    "nome": "Ana Mabjaia",
+    "documento": "BI-10000001",
+    "nascimento": "1998-04-12",
+    "nacionalidade": "Mocambicana",
+    "validade": "2030-04-12"
+  },
+  {
+    "nome": "Carlos Sitoe",
+    "documento": "BI-10000002",
+    "nascimento": "2001-11-03",
+    "nacionalidade": "Mocambicana",
+    "validade": "2020-01-01"
+  },
+  {
+    "nome": "",
+    "documento": "BI-10000003",
+    "nascimento": "1990-01-01",
+    "nacionalidade": "Mocambicana",
+    "validade": "2028-01-01"
+  },
+  {
+    "nome": "Lina Cossa",
+    "documento": "12345",
+    "nascimento": "1995-06-06",
+    "nacionalidade": "Mocambicana",
+    "validade": "2029-06-06"
+  }
+]
